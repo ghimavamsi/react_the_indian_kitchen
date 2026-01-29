@@ -1,0 +1,97 @@
+:root {
+  --themeGreen: #4caf50;
+  --textDark: #2e2e2e;
+  --bgLight: #ffffff;
+  --bgDark: #121212;
+  --textLight: #f1f1f1;
+}
+
+/* Navbar base */
+#main-navbar.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 2000;
+  background: var(--bgLight);
+  padding: 0.8rem 1.25rem;
+  transition: background 0.3s ease, box-shadow 0.3s ease, color 0.3s ease;
+}
+
+/* Brand */
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  color: var(--themeGreen) !important;
+  transition: color 0.3s ease;
+}
+
+/* Links */
+.navbar-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.nav-link {
+  color: var(--textDark) !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link.active,
+.nav-link:hover {
+  color: var(--themeGreen) !important;
+}
+
+/* Toggle button */
+.toggle-mode-btn {
+  border: 2px solid var(--themeGreen);
+  background: transparent;
+  color: var(--themeGreen);
+  border-radius: 8px;
+  font-weight: 600;
+  padding: 6px 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.toggle-mode-btn:hover {
+  background: var(--themeGreen);
+  color: var(--bgLight);
+}
+
+/* When scrolled */
+.navbar-scrolled {
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Dark mode */
+body.dark-mode {
+  background: var(--bgDark);
+  color: var(--textLight);
+}
+
+body.dark-mode #main-navbar {
+  background: var(--bgDark);
+}
+
+body.dark-mode .nav-link {
+  color: var(--textLight) !important;
+}
+
+body.dark-mode .nav-link.active,
+body.dark-mode .nav-link:hover {
+  color: var(--themeGreen) !important;
+}
+
+body.dark-mode .toggle-mode-btn {
+  border-color: var(--themeGreen);
+  color: var(--themeGreen);
+}
+
+body.dark-mode .toggle-mode-btn:hover {
+  background: var(--themeGreen);
+  color: var(--bgDark);
+}

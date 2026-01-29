@@ -1,0 +1,26 @@
+:root {
+  --bgLight: #ffffff;
+  --bgDark: #121212;
+  --textLight: #f1f1f1;
+  --textDark: #222222;
+}
+
+body.light-mode footer {
+  background: var(--bgLight);
+  color: var(--textDark);
+}
+
+body.dark-mode footer {
+  background: var(--bgDark);
+  color: var(--textLight);
+}
+
+footer a {
+  color: inherit;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+footer a:hover {
+  color: var(--themeGreen);
+}
